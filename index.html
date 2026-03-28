@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Today's Exclusive Furniture Coupons — FurniSavings</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  /* ============================================================
+     CSS CUSTOM PROPERTIES — FurniSavings Brand Palette
+  ============================================================ */
+  :root {
+    --cream:       #f7f3ed;
+    --cream-dark:  #ede8df;
+    --parchment:   #e8e0d0;
+    --forest:      #2d4a3e;
+    --forest-deep: #1e3329;
+    --forest-mid:  #3a5c4f;
+    --gold:        #b8955a;
+    --gold-light:  #d4af7a;
+    --gold-pale:   #f0e4cc;
+    --sienna:      #8b4513;
+    --text-dark:   #1a1a1a;
+    --text-mid:    #4a4a4a;
+    --text-light:  #7a7068;
+    --white:       #ffffff;
+    --shadow-sm:   0 2px 12px rgba(45,74,62,0.10);
+    --shadow-md:   0 6px 32px rgba(45,74,62,0.14);
+    --shadow-lg:   0 16px 60px rgba(45,74,62,0.18);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--text-dark);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ── DECORATIVE BACKGROUND TEXTURE ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      radial-gradient(ellipse at 15% 20%, rgba(184,149,90,0.08) 0%, transparent 55%),
+      radial-gradient(ellipse at 85% 80%, rgba(45,74,62,0.07) 0%, transparent 55%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M0 30 Q15 15 30 30 Q45 45 60 30' stroke='%23c4b49a' stroke-width='0.3' fill='none' opacity='0.4'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ── HEADER ── */
+  .site-header {
+    background: var(--forest-deep);
+    padding: 0 24px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.25);
+  }
+
+  .header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    gap: 16px;
+  }
+
+  .logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+
+  .logo-icon {
+    width: 36px;
+    height: 36px;
+    background: var(--gold);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .logo-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--cream);
+    letter-spacing: 0.02em;
+  }
+
+  .logo-text span { color: var(--gold-light); }
+
+  .header-tag {
+    font-size: 11px;
+    color: var(--gold-light);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 500;
+    opacity: 0.85;
+  }
+
+  /* ── HERO BANNER ── */
+  .hero {
+    background: linear-gradient(135deg, var(--forest-deep) 0%, var(--forest) 60%, var(--forest-mid) 100%);
+    position: relative;
+    overflow: hidden;
+    padding: 72px 24px 80px;
+    text-align: center;
+    z-index: 1;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='45' stroke='rgba(184,149,90,0.07)' stroke-width='1' fill='none'/%3E%3Ccircle cx='50' cy='50' r='30' stroke='rgba(184,149,90,0.05)' stroke-width='1' fill='none'/%3E%3C/svg%3E"),
+      radial-gradient(ellipse at 50% 0%, rgba(184,149,90,0.15) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(184,149,90,0.18);
+    border: 1px solid rgba(184,149,90,0.35);
+    color: var(--gold-light);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    border-radius: 40px;
+    margin-bottom: 28px;
+    position: relative;
+  }
+
+  .hero-eyebrow::before {
+    content: '';
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--gold-light);
+    animation: pulse-dot 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-dot {
+    0%,100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.7); }
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 6vw, 68px);
+    font-weight: 700;
+    color: var(--cream);
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    margin-bottom: 18px;
+    position: relative;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-sub {
+    font-size: clamp(15px, 2vw, 18px);
+    color: rgba(247,243,237,0.7);
+    max-width: 540px;
+    margin: 0 auto 40px;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  /* STATS ROW */
+  .hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    position: relative;
+  }
+
+  .stat {
+    text-align: center;
+  }
+
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--gold-light);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 11px;
+    color: rgba(247,243,237,0.55);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  .stat-divider {
+    width: 1px;
+    height: 40px;
+    background: rgba(184,149,90,0.25);
+    align-self: center;
+  }
+
+  /* ── SECTION WRAPPER ── */
+  .section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 64px 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .section-label::before, .section-label::after {
+    content: '';
+    display: block;
+    width: 36px;
+    height: 1px;
+    background: var(--gold);
+    opacity: 0.5;
+  }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 700;
+    color: var(--forest-deep);
+    line-height: 1.15;
+    margin-bottom: 12px;
+  }
+
+  .section-desc {
+    font-size: 15px;
+    color: var(--text-light);
+    max-width: 500px;
+    margin: 0 auto;
+    font-weight: 300;
+  }
+
+  /* ── COUPON GRID ── */
+  .coupon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 28px;
+  }
+
+  /* ── COUPON CARD ── */
+  .coupon-card {
+    background: var(--white);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: card-in 0.5s ease both;
+  }
+
+  .coupon-card:nth-child(1) { animation-delay: 0.05s; }
+  .coupon-card:nth-child(2) { animation-delay: 0.12s; }
+  .coupon-card:nth-child(3) { animation-delay: 0.19s; }
+  .coupon-card:nth-child(4) { animation-delay: 0.26s; }
+  .coupon-card:nth-child(5) { animation-delay: 0.33s; }
+
+  @keyframes card-in {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .coupon-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+  }
+
+  /* Dashed border effect on the sides */
+  .coupon-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(to right, var(--forest), var(--gold), var(--forest));
+  }
+
+  /* FEATURED badge */
+  .coupon-card.featured::after {
+    content: '⭐ Top Pick';
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: var(--gold);
+    color: var(--forest-deep);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+
+  /* CARD TOP */
+  .card-top {
+    background: linear-gradient(135deg, var(--forest-deep) 0%, var(--forest) 100%);
+    padding: 24px 24px 20px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card-top::after {
+    content: '';
+    position: absolute;
+    bottom: -20px; right: -20px;
+    width: 100px; height: 100px;
+    border-radius: 50%;
+    background: rgba(184,149,90,0.12);
+    pointer-events: none;
+  }
+
+  .discount-badge {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 3px;
+    background: var(--gold);
+    color: var(--forest-deep);
+    padding: 8px 16px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+  }
+
+  .discount-pct {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .discount-label {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    align-self: flex-end;
+    padding-bottom: 4px;
+  }
+
+  .card-product-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    font-weight: 600;
+    color: var(--cream);
+    line-height: 1.25;
+    margin-bottom: 6px;
+  }
+
+  .card-category {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(247,243,237,0.5);
+    font-weight: 500;
+  }
+
+  /* COUPON TORN EDGE EFFECT */
+  .torn-edge {
+    height: 20px;
+    background: linear-gradient(135deg, var(--forest-deep) 0%, var(--forest) 100%);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .torn-edge::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 20px;
+    background: var(--white);
+    border-radius: 50% 50% 0 0 / 20px 20px 0 0;
+  }
+
+  /* DOTTED SEPARATOR */
+  .card-separator {
+    border: none;
+    border-top: 2px dashed var(--parchment);
+    margin: 0 24px;
+    position: relative;
+  }
+
+  .card-separator::before, .card-separator::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--cream-dark);
+    box-shadow: inset 0 1px 4px rgba(0,0,0,0.1);
+  }
+
+  .card-separator::before { left: -32px; }
+  .card-separator::after  { right: -32px; }
+
+  /* CARD BODY */
+  .card-body {
+    padding: 20px 24px 24px;
+  }
+
+  .expires-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--text-light);
+    margin-bottom: 16px;
+    font-weight: 500;
+  }
+
+  .expires-row .icon { font-size: 14px; }
+
+  /* ── CTA BUTTON (the coupon code itself) ── */
+
+  /*
+  ╔══════════════════════════════════════════════════════════╗
+  ║  COUPON CODE BUTTONS — UPDATE THESE WHEN CODES EXPIRE   ║
+  ║  Each .coupon-btn has:                                   ║
+  ║    data-code="XXXXXXXX"   ← replace this code           ║
+  ║    href="https://amzn.to/XXXX"  ← replace this link     ║
+  ║  Also update the .expires-text span below each button   ║
+  ╚══════════════════════════════════════════════════════════╝
+  */
+
+  .coupon-btn-wrap {
+    position: relative;
+    margin-bottom: 14px;
+  }
+
+  .coupon-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    background: var(--gold-pale);
+    border: 2px dashed var(--gold);
+    border-radius: 10px;
+    padding: 14px 18px;
+    text-decoration: none;
+    color: var(--forest-deep);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .coupon-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, transparent 60%, rgba(184,149,90,0.2));
+    pointer-events: none;
+  }
+
+  .coupon-btn:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--forest-deep);
+    transform: scale(1.02);
+  }
+
+  .coupon-btn:hover .btn-action { opacity: 1; transform: translateX(0); }
+
+  .coupon-code-text {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .scissors-icon { font-size: 16px; opacity: 0.6; }
+
+  .btn-action {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--forest);
+    opacity: 0.7;
+    transform: translateX(4px);
+    transition: opacity 0.2s, transform 0.2s;
+    white-space: nowrap;
+  }
+
+  /* GO TO AMAZON LINK */
+  .go-to-amazon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    background: var(--forest);
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 12px 20px;
+    border-radius: 10px;
+    transition: background 0.2s, transform 0.15s;
+  }
+
+  .go-to-amazon:hover {
+    background: var(--forest-deep);
+    transform: translateY(-1px);
+  }
+
+  .go-to-amazon .arrow {
+    font-size: 15px;
+    transition: transform 0.2s;
+  }
+
+  .go-to-amazon:hover .arrow { transform: translateX(4px); }
+
+  /* COPY TOAST */
+  .copy-toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: var(--forest-deep);
+    color: var(--cream);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 40px;
+    border-left: 4px solid var(--gold);
+    opacity: 0;
+    transition: opacity 0.3s, transform 0.3s;
+    z-index: 999;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .copy-toast.visible {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  /* ── HOW TO USE ── */
+  .how-section {
+    background: linear-gradient(135deg, var(--forest-deep) 0%, var(--forest-mid) 100%);
+    padding: 64px 24px;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+  }
+
+  .how-section::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    border: 1px solid rgba(184,149,90,0.12);
+    pointer-events: none;
+  }
+
+  .how-section::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: 10%;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    border: 1px solid rgba(184,149,90,0.08);
+    pointer-events: none;
+  }
+
+  .how-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .how-section .section-label { color: var(--gold-light); }
+  .how-section .section-label::before, .how-section .section-label::after { background: var(--gold-light); }
+  .how-section .section-title { color: var(--cream); }
+  .how-section .section-desc { color: rgba(247,243,237,0.6); }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 44px;
+  }
+
+  .step-card {
+    background: rgba(247,243,237,0.06);
+    border: 1px solid rgba(184,149,90,0.15);
+    border-radius: 14px;
+    padding: 28px 24px;
+    text-align: center;
+  }
+
+  .step-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    font-weight: 700;
+    color: var(--gold);
+    opacity: 0.4;
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+
+  .step-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--cream);
+    margin-bottom: 8px;
+  }
+
+  .step-desc {
+    font-size: 13px;
+    color: rgba(247,243,237,0.55);
+    line-height: 1.65;
+  }
+
+  /* ── FOOTER ── */
+  .site-footer {
+    background: var(--forest-deep);
+    padding: 32px 24px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    border-top: 1px solid rgba(184,149,90,0.15);
+  }
+
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--cream);
+    margin-bottom: 8px;
+  }
+
+  .footer-logo span { color: var(--gold-light); }
+
+  .footer-note {
+    font-size: 12px;
+    color: rgba(247,243,237,0.4);
+    line-height: 1.6;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .footer-note a {
+    color: var(--gold-light);
+    text-decoration: none;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    .hero-stats { gap: 20px; }
+    .stat-divider { display: none; }
+    .coupon-grid { grid-template-columns: 1fr; }
+    .steps-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 420px) {
+    .steps-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="https://furnisavings.com" class="logo-area" target="_blank" rel="noopener">
+      <div class="logo-icon">🛋</div>
+      <span class="logo-text">Furni<span>Savings</span></span>
+    </a>
+    <span class="header-tag">Exclusive Coupon Deals</span>
+  </div>
+</header>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-eyebrow">Today's Verified Deals — Amazon.com</div>
+  <h1>Exclusive Furniture &amp;<br><em>Home Décor Coupons</em></h1>
+  <p class="hero-sub">Hand-picked promo codes from top sellers on Amazon.com — clip &amp; save instantly on furniture, storage &amp; home essentials.</p>
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num">5</div>
+      <div class="stat-label">Active Codes</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat">
+      <div class="stat-num">Up to 50%</div>
+      <div class="stat-label">Max Savings</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat">
+      <div class="stat-num">Today</div>
+      <div class="stat-label">Verified</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── COUPONS SECTION ── -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-label">Limited Time Offers</div>
+    <h2 class="section-title">Clip Your Coupon &amp; Shop on Amazon</h2>
+    <p class="section-desc">Click any coupon code to copy it, then use it at checkout on Amazon.com</p>
+  </div>
+
+  <div class="coupon-grid">
+
+    <!-- ════════════════════════════════════════════════════════════
+         COUPON 1 — UPDATE WHEN EXPIRED
+         · Replace data-code="6DA5EB4R" with new code
+         · Replace href on .go-to-amazon with new link
+         · Update .expires-text if needed
+    ════════════════════════════════════════════════════════════ -->
+    <div class="coupon-card">
+      <div class="card-top">
+        <div class="discount-badge">
+          <span class="discount-pct">30</span>
+          <span class="discount-label">% OFF</span>
+        </div>
+        <div class="card-product-name">Select Furniture &amp; Home Essentials</div>
+        <div class="card-category">Amazon.com — Deal #1</div>
+      </div>
+      <div class="torn-edge"></div>
+      <div class="card-body">
+        <div class="expires-row">
+          <span class="icon">🕐</span>
+          <span class="expires-text">Limited time — verify at checkout</span>
+        </div>
+        <div class="coupon-btn-wrap">
+          <button class="coupon-btn" data-code="6DA5EB4R" onclick="copyCode(this)" title="Click to copy code">
+            <span class="coupon-code-text"><span class="scissors-icon">✂</span> 6DA5EB4R</span>
+            <span class="btn-action">Copy Code →</span>
+          </button>
+        </div>
+        <a class="go-to-amazon" href="https://amzn.to/4cblMfp" target="_blank" rel="noopener sponsored">
+          Shop on Amazon.com <span class="arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════════
+         COUPON 2 — UPDATE WHEN EXPIRED
+         · Replace data-code="9ARC2R8Q" with new code
+         · Replace href on .go-to-amazon with new link
+         · Update .expires-text if needed
+    ════════════════════════════════════════════════════════════ -->
+    <div class="coupon-card featured">
+      <div class="card-top">
+        <div class="discount-badge">
+          <span class="discount-pct">45</span>
+          <span class="discount-label">% OFF</span>
+        </div>
+        <div class="card-product-name">Select Furniture &amp; Home Essentials</div>
+        <div class="card-category">Amazon.com — Deal #2</div>
+      </div>
+      <div class="torn-edge"></div>
+      <div class="card-body">
+        <div class="expires-row">
+          <span class="icon">🕐</span>
+          <span class="expires-text">Limited time — verify at checkout</span>
+        </div>
+        <div class="coupon-btn-wrap">
+          <button class="coupon-btn" data-code="9ARC2R8Q" onclick="copyCode(this)" title="Click to copy code">
+            <span class="coupon-code-text"><span class="scissors-icon">✂</span> 9ARC2R8Q</span>
+            <span class="btn-action">Copy Code →</span>
+          </button>
+        </div>
+        <a class="go-to-amazon" href="https://amzn.to/4sGOWsT" target="_blank" rel="noopener sponsored">
+          Shop on Amazon.com <span class="arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════════
+         COUPON 3 — UPDATE WHEN EXPIRED
+         · Replace data-code="MVOGUM8A" with new code
+         · Replace href on .go-to-amazon with new link
+         · Update .expires-text if needed
+    ════════════════════════════════════════════════════════════ -->
+    <div class="coupon-card">
+      <div class="card-top">
+        <div class="discount-badge">
+          <span class="discount-pct">40</span>
+          <span class="discount-label">% OFF</span>
+        </div>
+        <div class="card-product-name">Select Furniture &amp; Home Essentials</div>
+        <div class="card-category">Amazon.com — Deal #3</div>
+      </div>
+      <div class="torn-edge"></div>
+      <div class="card-body">
+        <div class="expires-row">
+          <span class="icon">🕐</span>
+          <span class="expires-text">Limited time — verify at checkout</span>
+        </div>
+        <div class="coupon-btn-wrap">
+          <button class="coupon-btn" data-code="MVOGUM8A" onclick="copyCode(this)" title="Click to copy code">
+            <span class="coupon-code-text"><span class="scissors-icon">✂</span> MVOGUM8A</span>
+            <span class="btn-action">Copy Code →</span>
+          </button>
+        </div>
+        <a class="go-to-amazon" href="https://amzn.to/4bDKtkE" target="_blank" rel="noopener sponsored">
+          Shop on Amazon.com <span class="arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════════
+         COUPON 4 — UPDATE WHEN EXPIRED
+         · Replace data-code="EWYOEA6J" with new code
+         · Replace href on .go-to-amazon with new link
+         · Update .expires-text if needed
+    ════════════════════════════════════════════════════════════ -->
+    <div class="coupon-card featured">
+      <div class="card-top">
+        <div class="discount-badge">
+          <span class="discount-pct">50</span>
+          <span class="discount-label">% OFF</span>
+        </div>
+        <div class="card-product-name">Select Furniture &amp; Home Essentials</div>
+        <div class="card-category">Amazon.com — Deal #4</div>
+      </div>
+      <div class="torn-edge"></div>
+      <div class="card-body">
+        <div class="expires-row">
+          <span class="icon">🕐</span>
+          <span class="expires-text">Limited time — verify at checkout</span>
+        </div>
+        <div class="coupon-btn-wrap">
+          <button class="coupon-btn" data-code="EWYOEA6J" onclick="copyCode(this)" title="Click to copy code">
+            <span class="coupon-code-text"><span class="scissors-icon">✂</span> EWYOEA6J</span>
+            <span class="btn-action">Copy Code →</span>
+          </button>
+        </div>
+        <a class="go-to-amazon" href="https://amzn.to/4m1Qw6c" target="_blank" rel="noopener sponsored">
+          Shop on Amazon.com <span class="arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════════
+         COUPON 5 — UPDATE WHEN EXPIRED
+         · Replace data-code="6QQEJ5E5" with new code
+         · Replace href on .go-to-amazon with new link
+         · Update .expires-text if needed
+    ════════════════════════════════════════════════════════════ -->
+    <div class="coupon-card">
+      <div class="card-top">
+        <div class="discount-badge">
+          <span class="discount-pct">50</span>
+          <span class="discount-label">% OFF</span>
+        </div>
+        <div class="card-product-name">Select Furniture &amp; Home Essentials</div>
+        <div class="card-category">Amazon.com — Deal #5</div>
+      </div>
+      <div class="torn-edge"></div>
+      <div class="card-body">
+        <div class="expires-row">
+          <span class="icon">🕐</span>
+          <span class="expires-text">Limited time — verify at checkout</span>
+        </div>
+        <div class="coupon-btn-wrap">
+          <button class="coupon-btn" data-code="6QQEJ5E5" onclick="copyCode(this)" title="Click to copy code">
+            <span class="coupon-code-text"><span class="scissors-icon">✂</span> 6QQEJ5E5</span>
+            <span class="btn-action">Copy Code →</span>
+          </button>
+        </div>
+        <a class="go-to-amazon" href="https://amzn.to/3PAFbO9" target="_blank" rel="noopener sponsored">
+          Shop on Amazon.com <span class="arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+  </div><!-- /coupon-grid -->
+</div><!-- /section -->
+
+<!-- ── HOW TO USE ── -->
+<section class="how-section">
+  <div class="how-inner">
+    <div class="section-header">
+      <div class="section-label">Simple &amp; Fast</div>
+      <h2 class="section-title">How to Use These Coupons</h2>
+      <p class="section-desc">Redeeming your discount takes under 60 seconds</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-number">01</div>
+        <div class="step-title">Copy the Code</div>
+        <p class="step-desc">Click the dashed coupon button above. The code is copied to your clipboard automatically.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">02</div>
+        <div class="step-title">Visit Amazon</div>
+        <p class="step-desc">Click "Shop on Amazon.com" to go directly to the eligible product listing on Amazon.com.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">03</div>
+        <div class="step-title">Add to Cart</div>
+        <p class="step-desc">Add the item to your cart and proceed to checkout as usual.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">04</div>
+        <div class="step-title">Paste &amp; Save</div>
+        <p class="step-desc">Paste the coupon code in the "Gift Cards &amp; Promotional Codes" box. Your discount applies instantly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="site-footer">
+  <div class="footer-logo">Furni<span>Savings</span></div>
+  <p class="footer-note">
+    We participate in the Amazon Associates Program and other affiliate marketing programs. When you purchase through our links, we may earn a small commission at no extra cost to you.
+    Coupon codes are subject to change or expiration — always verify availability at checkout.
+    <br><a href="https://furnisavings.com/affiliate-disclosure/" target="_blank">Affiliate Disclosure</a>
+  </p>
+</footer>
+
+<!-- ── COPY TOAST ── -->
+<div class="copy-toast" id="toast">✅ Code copied to clipboard!</div>
+
+<script>
+  function copyCode(btn) {
+    const code = btn.getAttribute('data-code');
+    if (!code) return;
+
+    // Try modern clipboard API first
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).then(() => showToast(code));
+    } else {
+      // Fallback for older browsers
+      const el = document.createElement('textarea');
+      el.value = code;
+      el.style.cssText = 'position:fixed;opacity:0;top:0;left:0;';
+      document.body.appendChild(el);
+      el.select();
+      document.execCommand('copy');
+      document.body.removeChild(el);
+      showToast(code);
+    }
+
+    // Visual feedback on button
+    const original = btn.innerHTML;
+    btn.innerHTML = `<span class="coupon-code-text">✅ ${code} — Copied!</span>`;
+    btn.style.background = '#d4f0dc';
+    btn.style.borderColor = '#21c55d';
+    setTimeout(() => {
+      btn.innerHTML = original;
+      btn.style.background = '';
+      btn.style.borderColor = '';
+    }, 2200);
+  }
+
+  function showToast(code) {
+    const toast = document.getElementById('toast');
+    toast.textContent = `✅ "${code}" copied to clipboard!`;
+    toast.classList.add('visible');
+    setTimeout(() => toast.classList.remove('visible'), 2800);
+  }
+</script>
+
+</body>
+</html>
